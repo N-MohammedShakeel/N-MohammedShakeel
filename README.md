@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently expanding my coding skills across multiple branches.
 
-- Check out my personal portfolio here: [ My Portfolio ]([https://n-mohammedshakeel.github.io/ms_portfolio/](https://ms-portfolio-2.vercel.app/)
+- Check out my personal portfolio here: [ My Portfolio ](https://ms-portfolio-2.vercel.app/)
 
 - 📂 Check out the resources i have been currently using here: [ DevEase ](https://n-mohammedshakeel.github.io/DevEase/)
 
